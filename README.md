@@ -181,6 +181,13 @@ Eight repos live so far — more industries are launching soon under [@open-ai-d
         </a>
     </td>
     <td align="center" style="word-wrap: break-word; width: 120.0; height: 120.0">
+        <a href=https://github.com/kommaks-i>
+            <img src=https://avatars.githubusercontent.com/u/315572482?v=4 width="80;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=kommaks-i/>
+            <br />
+            <sub style="font-size:12px"><b>kommaks-i</b></sub>
+        </a>
+    </td>
+    <td align="center" style="word-wrap: break-word; width: 120.0; height: 120.0">
         <a href=https://github.com/poptins>
             <img src=https://avatars.githubusercontent.com/u/49234453?v=4 width="80;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=poptins/>
             <br />
