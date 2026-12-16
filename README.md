@@ -80,6 +80,7 @@
 
 *These platforms use AI to draft subject lines and copy, build automated flows, and time sends per subscriber.*
 
+- **[FairValid MCP](https://fairvalid.com/help/mcp)** — Checks supplied email lists before marketing sends through an official hosted MCP server, keeping uncertain results explicit. `Freemium`
 - **[GetResponse](https://www.getresponse.com)** — Email marketing platform with an AI generator for subject lines, copy, and layouts. `Freemium`
 - **[Klaviyo](https://www.klaviyo.com)** — Ecommerce email and SMS platform with AI-generated segments, subject lines, and content. `Freemium`
 - **[Mailmodo](https://www.mailmodo.com)** — Generates AI email campaign strategies, templates, and interactive AMP emails. `Freemium`
