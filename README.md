@@ -104,6 +104,7 @@
 
 - **[HeyGen](https://www.heygen.com)** — Generates AI avatar videos with voice translation and lip-sync for marketing and social content. `Freemium`
 - **[InVideo](https://invideo.io)** — AI video generator that produces marketing videos from prompts or scripts with stock media. `Freemium`
+- **[Magic Hour](https://magichour.ai/)** — Browser-based AI video, image, and audio studio for marketing clips, lip sync, and text-to-video, with developer APIs. `Freemium`
 - **[Munch](https://www.getmunch.com)** — Repurposes long-form video into short, captioned clips optimized for TikTok, Reels, and Shorts. `Paid`
 - **[Opus Clip](https://www.opus.pro)** — Turns long-form video into short clips with AI-selected highlights, captions, and reframing. `Freemium`
 - **[Pictory](https://pictory.ai)** — Turns scripts or long-form video into short branded video content with AI voiceovers and captions. `Freemium`
