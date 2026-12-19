@@ -108,6 +108,7 @@
 - **[Munch](https://www.getmunch.com)** — Repurposes long-form video into short, captioned clips optimized for TikTok, Reels, and Shorts. `Paid`
 - **[Opus Clip](https://www.opus.pro)** — Turns long-form video into short clips with AI-selected highlights, captions, and reframing. `Freemium`
 - **[Pictory](https://pictory.ai)** — Turns scripts or long-form video into short branded video content with AI voiceovers and captions. `Freemium`
+- **[SpokesX](https://www.spokesx.com)** — AI video workspace for founders and marketing teams to produce short-form videos with reusable virtual actors and prompt B-roll. `Paid`
 - **[Synthesia](https://www.synthesia.io)** — Generates AI avatar presenter videos from text scripts for marketing and training content. `Freemium`
 
 ## AI Tools for Landing Page Optimization & CRO
