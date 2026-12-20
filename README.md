@@ -47,6 +47,7 @@
 - **[Frase](https://www.frase.io)** — Builds SEO content briefs and outlines from live SERP data, then scores drafts against them. `Paid`
 - **[MarketMuse](https://www.marketmuse.com)** — AI content planning platform that scores drafts and flags topic-coverage gaps versus competitors. `Paid (enterprise/custom pricing)`
 - **[NeuronWriter](https://neuronwriter.com)** — Analyzes highest-ranking pages for NLP-derived terms and gives writers a content score to target. `Paid`
+- **[Orkas (SeoGeoAgent)](https://orkas.ai/agents/seo-geo-agent/?source=gh_oaimkt)** — Creates on-page SEO briefs for content teams, with recommendations for headings, internal links, schema and supporting sources. `Freemium`
 - **[Outranking](https://www.outranking.io)** — Generates SERP-based outlines and AI drafts with checklists for on-page SEO. `Paid`
 - **[Scalenut](https://www.scalenut.com)** — Combines keyword clustering, SEO briefs, and AI drafting for content teams. `Paid`
 - **[Surfer SEO](https://surferseo.com)** — Content Editor scores drafts against live SERP data with on-page optimization guidelines. `Paid`
