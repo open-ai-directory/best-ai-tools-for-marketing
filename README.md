@@ -86,6 +86,7 @@
 - **[Mailmodo](https://www.mailmodo.com)** — Generates AI email campaign strategies, templates, and interactive AMP emails. `Freemium`
 - **[Omnisend](https://www.omnisend.com)** — Ecommerce email and SMS automation with an AI assistant for drafting full email campaigns. `Freemium`
 - **[Poptin](https://www.poptin.com/mcp/)** — Draft email campaigns, build audience segments, and analyze popup and form performance with a hosted MCP connector. `Freemium`
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 - **[Seventh Sense](https://www.theseventhsense.com)** — Uses AI to optimize individual send times and frequency for HubSpot and Marketo email sends. `Paid`
 
 ## AI Tools for Influencer Marketing & Creator Discovery
