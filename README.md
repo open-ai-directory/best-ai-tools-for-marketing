@@ -93,6 +93,7 @@
 *These platforms use AI-driven search and audience analysis to find, vet, and manage creator partnerships.*
 
 - **[Aspire](https://www.aspire.io)** — Influencer discovery and creator marketplace platform for ecommerce brands running ambassador programs. `Paid (enterprise/custom pricing)`
+- **[B2B Influencers](https://b2binfluencer.marketing/)** — B2B marketers can use AI-assisted summaries to compare creators by topic and check past sponsors of newsletters and podcasts. `Free`
 - **[CreatorIQ](https://www.creatoriq.com)** — Enterprise influencer marketing platform with creator CRM, fraud detection, and EMV reporting. `Paid (enterprise/custom pricing)`
 - **[Grin](https://grin.co)** — Creator management platform with an AI agent for recruiting, fulfillment, and attribution. `Paid (enterprise/custom pricing)`
 - **[Heepsy](https://www.heepsy.com)** — Searchable influencer database with AI, lookalike, and text-match search modes and audience analytics. `Freemium`
