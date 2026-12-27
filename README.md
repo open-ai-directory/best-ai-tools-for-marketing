@@ -60,6 +60,7 @@
 - **[Later](https://later.com)** — Visual content calendar built around Instagram-first planning with AI caption generation. `Freemium`
 - **[Publer](https://publer.com)** — Schedules and auto-publishes across networks with an AI assistant for captions and hashtags. `Freemium`
 - **[SocialBee](https://socialbee.com)** — Category-based post scheduling with AI caption generation and content recycling. `Paid`
+- **[Sofia](https://www.sofia-post.com/en)** — Small businesses can send a photo in WhatsApp, review the suggested caption and schedule it across social networks. `Freemium`
 - **[Vista Social](https://vistasocial.com)** — AI-powered scheduling, listening, and engagement command center for social teams. `Paid`
 
 ## AI Tools for Ad Copywriting & Creative Generation
