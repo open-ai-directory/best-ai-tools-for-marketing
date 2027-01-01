@@ -56,6 +56,7 @@
 *AI social schedulers draft captions, suggest hashtags, and time cross-platform posts automatically.*
 
 - **[Buffer](https://buffer.com)** — Schedules and publishes posts across social channels with a built-in AI caption assistant. `Freemium`
+- **[BulkPublish](https://www.bulkpublish.com)** — Schedules and publishes posts to 15 social networks with AI captions, approvals and analytics, for creators and teams. `Freemium`
 - **[FeedHive](https://feedhive.com)** — AI scheduler with post recycling, hashtag generation, and predictive optimal-send-time suggestions. `Paid`
 - **[Later](https://later.com)** — Visual content calendar built around Instagram-first planning with AI caption generation. `Freemium`
 - **[Publer](https://publer.com)** — Schedules and auto-publishes across networks with an AI assistant for captions and hashtags. `Freemium`
