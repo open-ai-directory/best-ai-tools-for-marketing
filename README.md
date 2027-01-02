@@ -70,6 +70,7 @@
 - **[AdCreative.ai](https://www.adcreative.ai)** — Generates ad creative and copy variants for paid social and search campaigns from brand assets. `Paid`
 - **[Copy.ai](https://www.copy.ai)** — AI copywriting workflows for ad copy, social captions, and marketing content generation. `Freemium`
 - **[Jacquard](https://www.jacquard.com)** — Enterprise AI platform (formerly Phrasee) that generates and optimizes on-brand marketing language across channels. `Paid (enterprise/custom pricing)`
+- **[MartLLM Ads Studio](https://martllm.com/ads-studio?ref=agent:best-ai-tools-for-marketing)** — Turns a product link and an ad template into a finished video ad with story, voices, music and captions, priced before it is made. `Paid`
 - **[Omneky](https://www.omneky.com)** — Generates and tests ad creative variants across Meta, Google, TikTok, and LinkedIn from brand assets. `Paid`
 - **[Pencil](https://trypencil.com)** — Generates static and video ad creative from brand assets and connects directly to major ad platforms. `Paid`
 - **[Persado](https://www.persado.com)** — Enterprise AI platform that generates and optimizes motivation-based marketing copy for regulated brands. `Paid (enterprise/custom pricing)`
