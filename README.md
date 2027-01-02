@@ -103,6 +103,7 @@
 
 *These tools turn scripts, footage, or long-form video into short, captioned clips for social distribution.*
 
+- **[GenPlenty](https://genplenty.com/)** — Turns product photos and motion prompts into vertical video ads for social media teams. `Paid`
 - **[HeyGen](https://www.heygen.com)** — Generates AI avatar videos with voice translation and lip-sync for marketing and social content. `Freemium`
 - **[InVideo](https://invideo.io)** — AI video generator that produces marketing videos from prompts or scripts with stock media. `Freemium`
 - **[Magic Hour](https://magichour.ai/)** — Browser-based AI video, image, and audio studio for marketing clips, lip sync, and text-to-video, with developer APIs. `Freemium`
